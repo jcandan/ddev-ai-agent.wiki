@@ -1,3 +1,5 @@
+[Draft]
+
 | Phase | Objective | Major Deliverables |
 |-------|------------|--------------------|
 | **M1 – Core Workflow Stack** | Ship stable DDEV add-on for n8n + Supabase | Solid default environment, docs, no host-port conflicts |
